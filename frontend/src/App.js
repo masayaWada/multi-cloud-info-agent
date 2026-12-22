@@ -1,9 +1,8 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import styled from "styled-components";
 import ChatInterface from "./components/ChatInterface";
 import Avatar from "./components/Avatar";
 import Header from "./components/Header";
-import { motion } from "framer-motion";
 
 const AppContainer = styled.div`
   display: flex;
