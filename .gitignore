@@ -183,7 +183,8 @@ dist
 
 # Gatsby files
 .cache/
-public
+# Gatsby の出力はリポジトリ直下だけ。frontend/public(CRA の index.html)は必要なので除かない
+/public
 
 # Storybook build outputs
 .out
