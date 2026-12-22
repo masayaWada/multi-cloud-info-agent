@@ -6,7 +6,7 @@ openai==1.3.0
 # Ollama クライアント (ローカルLLM用)
 ollama==0.1.7
 # その他のLLMクライアント (オプション)
-transformers==5.10.0
+transformers==5.25.0
 torch==2.13.0
 # クラウドサービス連携
 boto3==1.34.0
