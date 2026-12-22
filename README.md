@@ -91,7 +91,7 @@ make start
 ### プロジェクト構成
 
 ```
-├── frontend/          # React アプリケーション
+├── frontend/          # React アプリケーション（Vite）
 │   ├── src/          # コンポーネントやユーティリティ
 │   └── public/       # HTML テンプレートや静的ファイル
 ├── backend/          # Python / Flask アプリケーション
@@ -131,9 +131,9 @@ cd backend
 source venv/bin/activate
 pytest tests/ -v
 
-# フロントエンドテスト
+# フロントエンド（テストはまだないので、ビルドが通るかを確かめる）
 cd frontend
-npm test
+npm run build
 ```
 
 ## 🔧 設定
@@ -262,7 +262,7 @@ docker-compose exec ollama ollama pull llama2:7b-chat
 ## 📊 技術スタック
 
 ### フロントエンド
-- React 18
+- React 18（Vite 8）
 - Styled Components
 - Framer Motion
 - React Markdown
