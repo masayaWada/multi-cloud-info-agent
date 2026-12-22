@@ -130,8 +130,8 @@ class LLMService:
             return response['message']['content']
 
         except Exception as e:
-            logger.error(f"Ollama レスポンス生成エラー: {str(e)}")
-            return f"レスポンス生成中にエラーが発生しました: {str(e)}"
+            logger.exception("Ollama レスポンス生成エラー")
+            return "レスポンス生成中にエラーが発生しました。"
 
     def _generate_openai_response(self, system_prompt: str, user_prompt: str, max_tokens: int) -> str:
         """
@@ -156,8 +156,8 @@ class LLMService:
             return response.choices[0].message.content
 
         except Exception as e:
-            logger.error(f"OpenAI レスポンス生成エラー: {str(e)}")
-            return f"レスポンス生成中にエラーが発生しました: {str(e)}"
+            logger.exception("OpenAI レスポンス生成エラー")
+            return "レスポンス生成中にエラーが発生しました。"
 
     def analyze_user_intent(self, user_message: str) -> dict:
         """
